@@ -12,7 +12,7 @@ total_only=false
 # help message
 print_help() {
     cat << EOF
-Usage: ./count_lines.sh [OPTIONS]
+Usage: ./countlines.sh [OPTIONS]
 
 Options:
   -t, --type EXT         Filter by file extension(s) (e.g., -t .c .h)
@@ -25,16 +25,16 @@ You can also specify files as the first consecutive arguments; they will be adde
 If no path is provided, will default to "."
 
 Examples:
-  ./count_lines.sh --type .c .h --path ./includes --path-recursive ./src
+  ./countlines.sh --type .c .h --path ./includes --path-recursive ./src
       Count lines in .c and .h files inside ./includes and inside ./src all of its directories recursively
 
-  ./count_lines.sh Makefile file1.txt
+  ./countlines.sh Makefile file1.txt
       Count lines in the specific files (e.g., Makefile and file1.txt)
 
-  ./count_lines.sh --total-only -pr ./src
+  ./countlines.sh --total-only -pr ./src
       Show only the total line count in ./src/ recursively
 
-  ./count_lines.sh Makefile ../homework.docs dir1/file1.txt -p ./src -t .txt .c -tot
+  ./countlines.sh Makefile ../homework.docs dir1/file1.txt -p ./src -t .txt .c -tot
       Will count lines in file1.txt and in .c and .txt files inside ./src, ignoring Makefile and homework.docx
 EOF
 }
